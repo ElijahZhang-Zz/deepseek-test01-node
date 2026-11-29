@@ -1,0 +1,34 @@
+# 构建产物（可用 build.ps1 重新生成）
+/dist/
+
+# 本地备忘录数据与运行日志
+MojiNotes/
+notes.xml
+notes.backup.xml
+settings.xml
+selftest.log
+crash.log
+*.log
+
+# 编辑器 / IDE
+.vs/
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# .NET 临时文件
+bin/
+obj/
+*.pdb
+*.cache
+/tools/IconMaker.exe
+
+# 系统与临时文件
+Thumbs.db
+desktop.ini
+.DS_Store
+*.tmp
+~$*
